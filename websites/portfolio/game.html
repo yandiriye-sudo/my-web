@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+ <html>
+  <head>
+
+  <!--insert the contents of your portfolio's <head>  section here-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is an example of a meta description. This will often show up in search results so it is important to write a high quality description for each page of a website">
+    <title>WEBSITE NAME::PAGE NAME</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+  <!-- This is some minimum CSS for the game embedded in style tags.-->
+   <style>
+      canvas {
+        border: none;
+        border-radius: 10px;
+        box-shadow:1px 4px 20px #0482d6;
+        background-image: url("images/background.jpg");
+        background-size: cover;
+        display: block;
+        margin: 0 auto;
+    }
+   </style>
+ </head>
+
+<!--Note that the onload attribute includes the JavaScript to start the game. -->
+<body onload="startGame()">
+
+  <!--Insert the <header> and <nav> sections here.-->
+<header> 
+        <img class="logo" src="images/head.png" alt="" width="100px">
+        <h1> First JavaScript Game </h1> 
+    
+</header>
+     
+
+<nav>
+    <ul> 
+        
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="game.html">Game</a></li>
+       
+    </ul>
+
+</nav>
+<div class="Pa"> 
+    <p class="One">I made this game using the <a href="https://www.w3schools.com/graphics/game_intro.asp"> <span class="Link">W3Schools JavaScript tutorial</span></a> <span class="two">as a starting point. I enhanced the game with some classes of css</p>
+
+<p class="Three">Use the <span class="Four">CLICK ME</span> <span class="Five">button to stay in the air. How long can you fly?</span></p>
+
+</div>
+  <!--Insert the opening <main> tag here. The closing </main> will go at the end of the file.-->
+  
+<main> 
+   <!--This is the div that JavaScript will put the game into -->
+  <div id="game" ></div>
+
+  <!--This is where the accelerate button is right now, in a div with a class of game-controls -->
+  <!-- Desktop controls: uses mouse events -->
+<div class="game-controls desktop">
+    <button class="myButton" onmousedown="accelerate(-0.2)" onmouseup="accelerate(0.05)">[CLICK ME!]</button>
+    <a href=""><button class="myButton">PLAY AGAIN</button></a>
+</div>
+
+<!-- Mobile controls: uses touch events -->
+<div class="game-controls mobile">
+    <button class="myButton" ontouchstart="accelerate(-0.2)" ontouchend="accelerate(0.05)">[CLCIK ME]</button>
+    <a href=""><button class="myButton">PLAY AGAIN</button></a>
+</div>
+
+  <!-- This is the JavaScript for the game. Keep it in the <main> section-->
+   <script>
+      var myGamePiece;
+      var myObstacles = [];
+      var myScore;
+      var canvasWidth = 640;
+var canvasHeight = 360;
+
+if (window.innerWidth < 768) {
+    canvasWidth = 300;
+    canvasHeight = 300;
+}
+      function startGame() {  
+           
+          myGamePiece = new component(30, 30, "images/bird.png", 10, 120, "image");;
+          myGamePiece.gravity = 0.05;
+          myScore = new component("30px", "Consolas", "white", 420, 40, "text");
+          myGameArea.start();
+      }
+      
+      var myGameArea = {
+          canvas : document.createElement("canvas"),
+          start : function() {
+              this.canvas.width = canvasWidth;
+              this.canvas.height = canvasHeight;
+              this.context = this.canvas.getContext("2d");
+              var myGame = document.getElementById("game");
+              myGame.insertBefore(this.canvas, myGame.childNodes[0]);        
+              this.frameNo = 0;
+              this.interval = setInterval(updateGameArea, 20);
+           },
+          clear : function() {
+              this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+          }
+      }
+      
+      function component(width, height, color, x, y, type) {
+          this.type = type;
+          if (type=="image"){
+            this.image=new Image();
+            this.image.src=color;
+          }
+          this.score = 0;
+          this.width = width;
+          this.height = height;
+          this.speedX = 0;
+          this.speedY = 0;    
+          this.x = x;
+          this.y = y;
+          this.gravity = 0;
+          this.gravitySpeed = 0;
+          this.update = function() {
+              ctx = myGameArea.context;
+              if (type=="image"){
+                 ctx.drawImage(this.image, this.x, this.y, this.width, this.height);
+              }else
+              
+              if (this.type == "text") {
+                  ctx.font = this.width + " " + this.height;
+                  ctx.fillStyle = color;
+                  ctx.fillText(this.text, this.x, this.y);
+              } else {
+                  ctx.fillStyle = color;
+                  ctx.fillRect(this.x, this.y, this.width, this.height);
+              }
+          }
+          this.newPos = function() {
+              this.gravitySpeed += this.gravity;
+              this.x += this.speedX;
+              this.y += this.speedY + this.gravitySpeed;
+              this.hitBottom();
+              this.hitTop();
+          }
+          this.hitBottom = function() {
+              var rockbottom = myGameArea.canvas.height - this.height;
+              if (this.y > rockbottom) {
+                  this.y = rockbottom;
+                  this.gravitySpeed = 0;
+              }
+           }
+           this.hitTop = function() {
+              if (this.y < 0) {
+              this.y = 0;
+              this.gravitySpeed = 0;
+              }
+            }
+          this.crashWith = function(otherobj) {
+              var myleft = this.x;
+              var myright = this.x + (this.width);
+              var mytop = this.y;
+              var mybottom = this.y + (this.height);
+              var otherleft = otherobj.x;
+              var otherright = otherobj.x + (otherobj.width);
+              var othertop = otherobj.y;
+              var otherbottom = otherobj.y + (otherobj.height);
+              var crash = true;
+              if ((mybottom < othertop) || (mytop > otherbottom) || (myright < otherleft) || (myleft > otherright)) {
+                  crash = false;
+              }
+              return crash;
+          }
+      }
+      
+      function updateGameArea() {
+          var x, height, gap, minHeight, maxHeight, minGap, maxGap;
+          for (i = 0; i < myObstacles.length; i += 1) {
+              if (myGamePiece.crashWith(myObstacles[i])) {
+                  return;
+              } 
+          }
+          myGameArea.clear();
+          myGameArea.frameNo += 1;
+          if (myGameArea.frameNo == 1 || everyinterval(150)) {
+              x = myGameArea.canvas.width;
+              minHeight = 20;
+              maxHeight = 200;
+              height = Math.floor(Math.random()*(maxHeight-minHeight+1)+minHeight);
+              minGap = 50;
+              maxGap = 200;
+              gap = Math.floor(Math.random()*(maxGap-minGap+1)+minGap);
+              myObstacles.push(new component(20, height, "DeepSkyBlue", x, 0));
+              myObstacles.push(new component(20, x - height - gap, "CornflowerBlue", x, height + gap));
+          }
+          for (i = 0; i < myObstacles.length; i += 1) {
+              myObstacles[i].x += -1;
+              myObstacles[i].update();
+          }
+          myScore.text="SCORE: " + myGameArea.frameNo;
+          myScore.update();
+          myGamePiece.newPos();
+          myGamePiece.update();
+      }
+      
+      function everyinterval(n) {
+          if ((myGameArea.frameNo / n) % 1 == 0) {return true;}
+          return false;
+      }
+      
+      function accelerate(n) {
+          myGamePiece.gravity = n;
+      }
+   </script>
+  
+   <!--Insert the closing </main> and your <footer> here. -->
+</main>
+
+<footer>  
+
+        <p> 
+           <a href="https://saintpaul.edu">My College</a> <br>
+       </p>
+<p>
+    <a href="tel:000-304-0000">020-252-6379</a> &bull;
+        <a href="mailto:soloriye49@gmail.com">Email Me</a> &bull;
+        <a href="tel:000-805-0000">Text Me!</a> <br>    
+ </p>  
+ <small> &copy; 2026 My portfolio. All rights reserved. </small> 
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

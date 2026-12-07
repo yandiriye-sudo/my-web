@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Redaction+35:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: #ffffff;
+      font-family: "Instrument Serif", serif;
+      margin: 0;
+     background: linear-gradient(to bottom,#442106,#916744,#a77c5b,#000000);
+      color: white;
+      font-family: "Cormorant Garamond", serif;
+      
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(images/head\ img.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+
+}
+
+.home-hero{
+   box-shadow: 0px 0px 50px rgb(197, 127, 22);
+     
+}
+.home-hr{
+    border: 2px solid #291403;
+
+}
+.bi{
+    color: rgb(12, 232, 240);
+    font-size: 1.2em; 
+}
+.big-three{
+    
+   text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+footer i{
+    margin-right: 10px;
+}
+#icon{
+    font-size: 50px;
+    color: #042b46;
+   display: block;
+   text-align: center;
+
+}
+
+.inf{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    color: #f6d23d;
+box-shadow: 0px 0px 10px rgb(238, 222, 6);
+cursor: pointer;
+}
+.inf:hover{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.9em;
+    transition: all ease 1.3s;
+    padding: 5px;
+    color: #ccc9c6;
+box-shadow: 0px 0px 10px rgb(233, 141, 3);
+cursor: pointer;
+}
+.btn{
+    color: #ffffff;
+    background-color: #000000;
+    margin-bottom: 25px;
+}
+.btn:hover:hover{
+    font-size: 1.2em;
+    color: #ffffff;
+    transition: ease  all 1.5s;
+    background-color: #57300b;
+    margin-bottom: 25px;
+}
+
+.col-md-4{
+    text-align: center;
+}
+.pa{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.3em;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    min-height: 100px;
+}
+
+
+.btn:hover{
+
+    color: #ffffff;
+    background-color: #040a5ebe;
+    transition: ease 1s;
+    
+}
+
+.text{
+    color: #f6d23d;
+    font-size: 1.3em;
+    cursor: pointer;
+}
+.text2{
+    color: #05fcd3f3;
+    font-size: 1.6em;
+    cursor: pointer;
+}
+.text3{
+    color: #3dcbf6;
+    font-size: 1em;
+    cursor: pointer;
+}
+.imgl{
+    border-radius: 50px;
+    box-shadow: 0px 3px 10px rgb(253, 253, 253);
+   
+}
+hr.accent {
+  border: none;
+  border-top: 2px solid #ddd;
+  width: 98%;
+  margin: 0 auto;
+}
+/* the wrapping element around the hr: */
+.accent-wrap4 {
+  text-align: center;
+  position: relative;
+  margin-top: 20px;
+}
+.accent-wrap4::after {
+  content: "༺♛༻";
+  position: relative;
+  top: -0.75em;
+  padding: 0 10px;
+  background: none;
+  color: #F6D23D;
+  text-shadow: 0 0 1px #00000040;
+}
+
+
+
+
+hr.home-hr {
+  border: none;
+  border-top: 2px solid #ddd;
+  width: 98%;
+  margin: 0 auto;
+}
+/* the wrapping element around the hr: */
+.accent-wrap {
+  text-align: center;
+  position: relative;
+}
+.accent-wrap::after {
+  content: "꧁༺✦༻꧂";
+  position: relative;
+  top: -0.75em;
+  padding: 0 10px;
+  background: none;
+  color: #F6D23D;
+  text-shadow: 0 0 1px #00000040;
+}
+
+
+
+
+/* I doubleed so i can have 2 hr and i got thwe desing from online */
+hr.accent-bottom {
+  border: none;
+  border-top: 2px solid #ddd;
+  width: 98%;
+  margin: 0 auto;
+}
+
+.accent-wrap2 {
+  text-align: center;
+  position: relative;
+}
+.accent-wrap2::after {
+  content: "༺✦༻";
+  position: relative;
+  top: -0.75em;
+  padding: 0 10px;
+  background: none;
+  color: #F6D23D;
+  text-shadow: 0 0 1px #00000040;
+}
+nav{
+    padding: 5px;
+    background: linear-gradient(to left, black, #9e6f0a7a, #9e6f0a7a, #9e6f0a7a, black);
+   box-shadow: 0px 8px 40px rgb(218, 116, 20);
+   position: relative;
+}
+nav:hover{
+     background-color: 	#1a1614e7;
+   transition: ease 1.5s;
+}
+
+
+
+
+   /* CSS for the JavaScript photo gallery */
+.gallery .preview{
+    width: 100%;
+    height: auto;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.gallery .gallery-thumbnails img {
+    width: 100px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+}
+
+
+
+.im{
+    border: 2px solid rgb(66, 50, 4);
+    border-radius: 20px;
+    box-shadow: 1px 1px 20px rgb(131, 93, 10);
+}
+.im:hover{
+     border: 3px solid rgb(163, 117, 8);
+    border-radius: 20px;
+    box-shadow: 1px 1px 1 50px rgb(219, 127, 5);
+    transition: all ease 1s;
+}
+
+
+
+
+
+
+hr.btm {
+  border: none;
+  border-top: 2px solid #ddd;
+  width: 100%;
+  margin: 0 auto;
+}
+/* the wrapping element around the hr: */
+.accent-wrap3 {
+  text-align: center;
+  position: relative;
+  margin-top: 20px;
+}
+.accent-wrap3::after {
+  content: "༺ The End ༻";
+  font-size: 1.2em;
+  position: relative;
+  top: -0.75em;
+  padding: 0 10px;
+  background: none;
+  color: #F6D23D;
+  text-shadow: 0 0 1px #00000040;
+}
+
+
+
+
+
+
+
+
+.logo{
+    margin: 0;
+    display: block;
+
+}
+header h1{
+    font-size: 30px;
+    color: #512B18;
+}
+
+
+header small{
+    font-size: 23px;
+}
+
+nav a:hover{
+    background-color: #3d210fc5;
+    border-radius: 50px;
+    color: white;
+    font-size: 20px;
+    transition: ease all 1.5s;
+    
+}
+
+nav a{
+    /* to add space around it, 
+    padding for space*/
+    padding: 10px 20px;
+}
+.game-controls{
+    text-align: center;
+}
+.myButton{
+border: 2px solid #4e07d1;
+border-radius: 10px;
+font-size: 1.1em;
+color: white;
+box-shadow: 1px 1px 5px #fc0915a9;
+background-color: #4207af;
+font-family: "Redaction 35", serif;
+cursor: pointer;
+/* I just learned about transitions so i will use it on my buttons
+to change font-size stoomthly. without transitions the font-size change 
+will jump.*/
+transition: 1s ease;    
+}
+
+.myButton:hover{
+    background-color: #340b80;
+    font-size: 1em;
+    transition: 1s ease;
+}
+
+.Pa {
+padding: 10px;
+font-family: "Cormorant Garamond", serif;
+  color: rgb(240, 238, 243);
+  font-size: 1.2em;
+  
+
+} 
+.Link{
+    color: #352e2e;
+    font-size: 1.2em;
+}
+.Pa a{
+    text-decoration: none;
+
+
+}
+.One{
+    color: rgb(192, 25, 25);
+    font-size: 1.4em;
+}
+.two{
+    color: #04ff43;
+    font-size: 1.5;
+}
+
+.Three{
+    color: #000000;
+    font-size: 1.3em;
+}
+.Four{
+    color: #b80be4;
+    font-size: 1.4;
+}
+
+.Five{
+    color: #180f29b6;
+}
+header{
+    text-align: center;
+ font-family: "Redaction 35", serif;
+}
+h1{
+     font-family: "Redaction 35", serif;
+}
+p{
+    font-family: "Cormorant Garamond", serif;
+    line-height: 2;
+    font-size: 1.1em;/* i am using font size of 1.1em to read better */
+}
+.home-hero{
+    background-image: url("images/head\ bg.jpg");
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+     padding-top: 30px;
+}
+
+.home-logo{
+   display: block;
+    margin: 0 auto;
+    border-radius: 50px;
+    border: 5px solid #512B18;
+    box-shadow: 0px 3px 10px black;
+    /*wow i didnt think it would turn out this good */
+   
+}
+
+
+.home-hero h1{
+    font-family: "dancing script", cursive;
+    font-family: "Cormorant Garamond", serif;
+    color: white;
+    font-size: 60px;
+    text-align: center;
+    padding: 50px;
+    padding-top: 20px;
+    margin: 0;
+
+
+     background: linear-gradient(to bottom, white, gold, black, black);
+ /* I wanted to make my text a gradeint i used background clip and 
+ webkit for both background clip and background color,
+ without those 3 it wont work.*/
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent
+}
+.home-photo{
+    
+    height: auto;
+    margin: 50px 0px 10px 20px;
+   
+}
+footer{
+    clear: both;
+}
+
+
+.lowe-footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #532206;
+    color: white;
+    font-family: "Redaction 35", serif;
+}
+
+
+.mid-fut p{
+    font-family: "Crimson Text", serif;
+}
+
+
+footer small{
+    color: white;
+}
+
+h2{
+    background-color: #09193b;
+    overflow: hidden;
+    border: 2px solid #1d0acc;
+    text-align: center;
+    box-shadow: 1px 28px 40px rgb(19, 9, 77);
+    border-radius: 50px;
+background: linear-gradient(to right, #131452, #03084e); 
+color: white;
+
+}
+main{
+    max-width: 800px;
+    margin: 0 auto;
+   padding: 10px;
+}
+
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 8px 0;
+    text-align: center;
+
+
+}
+
+nav li{
+    display: inline;
+    padding: 20px;
+}
+nav a{
+    text-decoration: none; 
+}
+nav a:link{
+    color: rgb(255, 252, 252);
+    font-size: 25px;
+
+}
+
+nav a:visited{
+    color: rgb(0, 0, 0);
+}
+
+nav a:hover{
+    color: #ffffffd3;
+}
+
+nav a:active{
+    color: rgb(17, 209, 0);
+}
+
+footer{
+    text-align: center;
+   
+
+}
+a:link{
+    color: rgb(210, 225, 231);
+    padding: 15px;
+    border-radius: 50px;
+    font-size: 1em;
+}
+
+a:visited{
+    color: aqua;
+
+}
+
+.links{
+    text-decoration: none;
+}
+
+a:hover{
+    color: rgb(255, 253, 253);
+}
+
+a:active{
+    color: rgb(0, 255, 21);
+}
+
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+		font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+	h1{
+		font-size: 1.8em;
+}
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+	h1{
+		font-size: 1.5em;
+	}
+}
+
+/* Game button switching for mobile */
+.mobile {
+    display: none;
+}
+@media only screen and (max-width: 768px) {
+    .desktop {
+        display: none;
+    }
+    .mobile {
+        display: block;
+        touch-action: manipulation;
+    }
+}

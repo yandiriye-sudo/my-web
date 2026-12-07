@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+
+body{
+    background-color: #ffffff;
+      font-family: "Instrument Serif", serif;
+      margin: 0;
+}
+
+header{
+    text-align: center;
+
+}
+i.fa{
+    font-size: 5em;
+    color: #800020;
+}
+i.fa:hover{
+    color: #5C0A1E;
+    font-size: 5.1em;
+
+}
+nav{
+    padding: 5px;
+    background-color: blue;
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+/*what if i do nav:hover to make it all go together*/
+nav:hover{
+    background-color: rgb(0, 0, 0);
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 8px 0;
+    text-align: center;
+
+
+}
+nav li{
+    display: inline;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none; 
+}
+nav a:link{
+    color: rgb(255, 254, 254);
+}
+
+nav a:visited{
+    color: rgb(0, 0, 0);
+}
+
+nav a:hover{
+    color: #04ff43;
+}
+
+nav a:active{
+    color: rgb(17, 209, 0);
+}
+main{
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    border-top: rgb(158, 110, 185) 3px solid;
+
+}
+a:link{
+    color: rgb(141, 0, 223);
+}
+
+a:visited{
+    color: aqua;
+}
+
+a:hover{
+    color: rgb(0, 0, 0);
+}
+
+a:active{
+    color: rgb(0, 255, 21);
+}
+
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+		font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+	h1{
+		font-size: 1.8em;
+}
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+	h1{
+		font-size: 1.5em;
+	}
+}

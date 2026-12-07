@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+body{
+background: linear-gradient(to bottom, #000000,#4e2727,#dddddd,#0d2716,#000000,#0000009c,#000000,#000000); 
+font-family: "Crimson Text", serif;
+      font-family: "Instrument Serif", serif;
+      margin: 0;
+}
+.site-title{
+    font-size: 3.5em;
+    color: #f70404;
+    text-shadow: 10px 10px 10px rgb(182, 165, 18);
+
+    background: linear-gradient(to bottom, red, red, white,rgb(6, 134, 34), rgb(7, 102, 35));
+ /* I wanted to make my text a gradeint so i use 
+ a new skill that i learned, i used background clip and 
+ webkit for both background clip and background color,
+ without those 3 it wont work.*/
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent
+}
+nav{
+    padding: 5px;
+   background: linear-gradient(to left,#ce4607ea, #000000,#d84207); 
+
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+}
+nav:hover{
+    
+   background: linear-gradient(to left,#f70303ea, #000000,#000000,#ff0101); 
+  
+    
+}
+header{
+    text-align: center;
+
+}
+.hero-img{
+    border: 4px solid rgb(233, 9, 9);
+    border-radius: 30px;
+    box-shadow: 1px 10px 10px rgb(243, 3, 3);
+    
+}
+#preview{
+    border: 4px solid rgb(117, 117, 117);
+    border-radius: 30px;
+    box-shadow: 1px  1px 20px white;
+}
+.gallery-thumbnails{
+    padding-top: 30px;
+    border: none;
+}
+.im{
+    border: 2px solid rgb(216, 210, 210);
+    border-radius: 20px;
+    box-shadow: 1px 1px 10px rgb(230, 223, 223);
+}
+.im:hover{
+     border: 2px solid rgb(255, 6, 6);
+    border-radius: 20px;
+    box-shadow: 1px 1px 100px rgb(248, 3, 3);
+    transition: all ease 1s;
+}
+.change-later{
+    border: 2px solid rgb(21, 77, 14);
+    border-radius:20px;
+    margin-top: 20px;
+    /* i used margin top to bring it 
+    down i tried to use padding but it didnt work
+    so i tried marin and it worked*/
+    background-color: rgba(247, 244, 244, 0);
+    /* i turned the color down to 0*/
+    box-shadow: 1px 1px 50px rgb(21, 63, 11);
+    text-align: center;
+}
+main{
+    width: 1200px;
+}
+    /* CSS for the JavaScript photo gallery */
+.gallery .preview{
+    width: 100%;
+    height: auto;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gallery .gallery-thumbnails img {
+    width: 100px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+}
+
+
+i.fa{
+    font-size: 60px;
+    color: #084918;
+    padding-top: 30px;
+}
+i.fa:hover{
+    color: #02471950;
+    /* i turned the color down it belends with thye 
+    background*/
+    font-size: 50px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+
+}
+
+
+.change-later{
+    color: white;
+    font-size: 1.2em;
+    padding-top: 30px;
+}
+
+main{
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    border-top: rgb(0, 195, 255) 3px solid;
+    background-color: #491407;
+    color: white;
+    
+}
+
+footer, p{
+    font-family: "Crimson Text", serif;
+}
+.inner-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+     background: linear-gradient(to top,#a08787ea, #0a0a0e,#1b1313,#5f5151); 
+}
+
+footer h3 {
+    font-size: 20px;
+    color: #f9fd07;/* i chose this yellow color 
+    so i can match the eagle's mouth.*/
+}
+
+footer .fa {
+    font-size: 15px;
+    padding-top: 0px ;
+  
+}
+
+.lower-footer {
+    background-color: #1c152b;
+    color: #e4e711;
+    text-align: center;
+    padding: 20px;
+     background: linear-gradient(to left,#ffffffea, #000000,#000000,#ffffff); 
+}
+
+
+footer, p{
+    color: white;
+}
+a:link{
+    color: rgb(255, 255, 255);
+}
+
+a:visited{
+    color: aqua;
+}
+
+a:hover{
+    color: rgba(247, 242, 242, 0.521);
+}
+
+a:active{
+    color: rgb(0, 255, 21);
+}
+
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 8px 0;
+    font-size: 1.5em;
+    text-align: center;
+
+
+}
+nav li{
+    display: inline;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none; 
+}
+nav a:link{
+    color: rgb(255, 254, 254);
+}
+
+nav a:visited{
+    color: rgb(255, 254, 254);
+}
+
+nav a:hover{
+    color: #04cdff;
+}
+
+nav a:active{
+    color: rgb(0, 209, 209);
+}
+
+
+
+
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+		font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+	h1{
+		font-size: 1.8em;
+}
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+	h1{
+		font-size: 1.5em;
+	}
+}

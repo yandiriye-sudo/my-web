@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is an example of a meta description. This will often show up in search results so it is important to write a high quality description for each page of a website">
+    <title>Animals</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is an example of a meta description. This will often show up in search results so it is important to write a high quality description for each page of a website">
+    <title>WEBSITE NAME::PAGE NAME</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header> 
+        
+        <div class="site-title">
+            Animal Photography
+        </div>
+    
+ </header>
+     
+
+ <nav>
+    <ul> 
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+       <li><a href="../portfolio/portfolio.html">Portfolio</a></li>
+         
+    </ul>
+
+</nav>
+
+  
+ <main>
+  
+ <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-12">
+         <img class="hero-img img-fluid" src="imgs/crop-fox.jpg" alt="A fox" width="1200" height="400">
+       
+      </div>
+    </div>
+  </div>
+
+       <div class="row">
+    <div class="col-md-2">
+       <i class="fa fa-camera-retro" aria-hidden="true"></i>
+    </div>
+
+    <div class="col-md-10">
+        <p class="change-later">The website features photographs 
+            of animals from Pixabay.com. The 
+            key to animal photography is patience. <br>
+            It can take a long time to get the right
+             lighting and the best view of the animal.
+              When photographing animals, <br> you do not have
+               a lot of control...you need to wait for them.</p>
+    </div>
+</div>
+
+       
+
+<!-- My 3rd Row for JavaScript Gallery -->
+ <div class="row">
+
+ <div class="col-sm-12">
+
+      <!-- My Photo gallery code-->
+  <div class="gallery">
+
+    <!-- Big preview image. Starts out matching the first thumbnail below. -->
+    <div class="preview">
+        <img id="preview" src="imgs/crop-eg.jpg" alt="An eagale"  height="600" width="800"/>
+    </div>
+
+    <!-- Clickable thumbnails. Clicking one swaps the preview image above. -->
+    <div class="gallery-thumbnails">
+
+        <img class="im" onclick="document.getElementById('preview').src = document.getElementById('img1').src; document.getElementById('preview').alt = document.getElementById('img1').alt;" id="img1" src="imgs/crop-bson.jpg" alt="A Bison" />
+
+        <img class="im" onclick="document.getElementById('preview').src = document.getElementById('img2').src; document.getElementById('preview').alt = document.getElementById('img2').alt;" id="img2" src="imgs/crop-tra.jpg" alt="A spider idk the name of this" />
+
+        <img class="im"onclick="document.getElementById('preview').src = document.getElementById('img3').src; document.getElementById('preview').alt = document.getElementById('img3').alt;" id="img3" src="imgs/crop-Odeer.jpg" alt="A deer" />
+
+        <img class="im" onclick="document.getElementById('preview').src = document.getElementById('img4').src; document.getElementById('preview').alt = document.getElementById('img4').alt;" id="img4" src="imgs/gren.jpg" alt="green" />
+<!-- I added few more imgs and chnaged the names to img5, img6 , img7, i might add few more -->
+        <img class="im" onclick="document.getElementById('preview').src = document.getElementById('img5').src; document.getElementById('preview').alt = document.getElementById('img5').alt;" id="img5" src="imgs/crop-tur.jpg" alt="turtule" />
+        <img class="im" onclick="document.getElementById('preview').src = document.getElementById('img6').src; document.getElementById('preview').alt = document.getElementById('img6').alt;" id="img6" src="imgs/horns.jpg" alt="bufflow?" />
+        
+         <!--  i gave my imgs a class name of im,
+           so i can give them a border radius -->
+    
+       
+
+ </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+ </div>
+
+
+
+
+
+
+
+ </main>
+
+
+<footer>
+
+ <div class="inner-footer">
+
+ <div class="container-fluid">
+   <div class="row">
+ <!-- My left side -->
+  <div class="col-sm-6">
+
+ <h3>Web Design Exercise</h3>
+
+    <p>
+      I created this Animal Photography web page as
+a lab assignment in my HTML Fundamentals
+course. The images are royalty-free photos
+ from pixabay.com. JavaScript was used to
+make the photo gallery, and Bootstrap
+ columns for responsive layout.
+    </p>
+
+ </div>
+
+  <!-- My right side -->
+   <div class="col-sm-6">
+
+   <h3>Connect With Animal Photography</h3>
+ 
+    <p>
+       <i class="fa fa-bell" aria-hidden="true"></i>
+        Notofication
+       </p>
+
+  <p>
+    <i class="fa fa-phone" aria-hidden="true"></i>
+      Give Me a Call
+    </p>
+
+<p>
+ <i class="fa fa-commenting" aria-hidden="true"></i>
+ Email Me
+</p>
+
+  </div>
+
+</div>
+  </div>
+
+ </div>
+
+    <!--My Bottom Footer -->
+    <div class="lower-footer">
+        <small>&copy; 2026 Animal Photography. All rights reserved.</small>
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+ </body>
+
+</html> 
